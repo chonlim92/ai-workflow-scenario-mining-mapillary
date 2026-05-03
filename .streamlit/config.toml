@@ -1,0 +1,10 @@
+[theme]
+base="dark"
+primaryColor="FFF700"
+
+[server]
+headless = true
+port = 8502
+
+[browser]
+gatherUsageStats = false

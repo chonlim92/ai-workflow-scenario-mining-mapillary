@@ -1,0 +1,6 @@
+[submodule "mapillary-python-sdk"]
+	path = mapillary-python-sdk
+	url = https://github.com/mapillary/mapillary-python-sdk.git
+[submodule "generative-ai-image-search-application"]
+	path = generative-ai-image-search-application
+	url = https://github.com/chonlim92/generative-ai-image-search-application.git

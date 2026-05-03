@@ -1,0 +1,54 @@
+# Virtual environments
+.genai_workflow_venv/
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Output and temp folders - keep directories, ignore contents
+output/**
+!output/.gitkeep
+temp_files/**
+!temp_files/.gitkeep
+
+# Low curb locations - keep directory, ignore contents
+low_curb_locations/**
+!low_curb_locations/.gitkeep
+
+# Resource files (logos, watermarks)
+resource/
+
+# Large/binary files
+*.zip
+*.tar.gz
+*.pkl
+*.h5
+*.pt
+*.pth
+*.onnx
+*.bin
